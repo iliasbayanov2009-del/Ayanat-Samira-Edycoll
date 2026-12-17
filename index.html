@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EDUCOLLEGE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <div class="navigation">
+        <a href="#" class="logo">🎓 EDUCOLLEGE</a>
+
+        <button class="menu-toggle" type="button" aria-label="Мәзір" aria-expanded="false">☰</button>
+
+        <nav>
+            <a href="#">Басты бет</a>
+            <a href="#news">Жаңалықтар</a>
+            <a href="#specialties">Мамандықтар</a>
+            <a href="#">Жеке кабинет</a>
+        </nav>
+
+        <div class="nav-actions">
+            <input type="search" placeholder="Іздеу..." aria-label="Іздеу">
+            <button class="login">Кіру</button>
+        </div>
+    </div>
+
+    <!-- Басты экран -->
+    <header class="hero">
+        <div class="hero-content">
+            <p>EDUCOLLEGE — талапкерлер мен студенттерге
+                арналған білім беру платформасы.</p>
+
+            <h1>БОЛАШАҒЫҢДЫ БҮГІННЕН<br>
+                <span>БАСТА!</span>
+            </h1>
+
+            <a href="#specialties" class="btn">Қолжетімді туралы</a>
+            <a href="#specialties" class="btn blue">Мамандықтарды көру →</a>
+        </div>
+    </header>
+
+    <p class="no-results" hidden>Ештеңе табылмады.</p>
+
+    <!-- Мамандықтар -->
+    <section class="specialties" id="specialties">
+        <h2>ӨЗІҢЕ ЛАЙЫҚТЫ МАМАНДЫҚТЫ ТАҢДА!</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="it.jpg" alt="IT мамандығы">
+                <h3>IT және бағдарламалау</h3>
+                <p>Заманауи технологиялар</p>
+                <a href="#">Толығырақ →</a>
+            </div>
+
+            <div class="card">
+                <img src="economy.jpg" alt="Экономика">
+                <h3>Экономика және басқару</h3>
+                <p>Қаржылық сауаттылық</p>
+                <a href="#">Толығырақ →</a>
+            </div>
+
+            <div class="card">
+                <img src="design.jpg" alt="Дизайн">
+                <h3>Дизайн</h3>
+                <p>Шығармашылық бағыт</p>
+                <a href="#">Толығырақ →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Жаңалықтар -->
+    <section class="news" id="news">
+        <h2>ЖАҢАЛЫҚТАР</h2>
+
+        <div class="news-cards">
+
+            <div class="news-card">
+                <img src="news1.jpg" alt="Ашық есік күні">
+                <h3>Ашық есік күні</h3>
+                <p>Студенттер үшін ашық есік күні ұйымдастырылды.</p>
+                <a href="#">Толығырақ →</a>
+            </div>
+
+            <div class="news-card">
+                <img src="news2.jpg" alt="Студенттер жетістігі">
+                <h3>Студенттер жетістігі</h3>
+                <p>Студенттер байқауда өз өнерлерін көрсетті.</p>
+                <a href="#">Толығырақ →</a>
+            </div>
+
+            <div class="news-card">
+                <img src="news3.jpg" alt="Жаңа оқу жылы">
+                <h3>Жаңа оқу жылына дайындық</h3>
+                <p>Колледжде жаңа оқу жылына дайындық басталды.</p>
+                <a href="#">Толығырақ →</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h2>EDUCOLLEGE</h2>
+            <p>Қарапайым • Заманауи • Ыңғайлы</p>
+        </div>
+
+        <div class="contact">
+            <p>📞 +7 (707) 123 45 67</p>
+            <p>✉ info@educollege.kz</p>
+            <p>📍 Алматы қ., Қазақстан</p>
+        </div>
+
+        <p class="copyright">© 2026 EDUCOLLEGE. Барлық құқықтар қорғалған.</p>
+    </footer>
+
+    <button class="to-top" type="button" aria-label="Жоғарыға" hidden>↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

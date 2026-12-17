@@ -1,0 +1,321 @@
+/* Барлық элементтер */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8fb;
+    color: #173b54;
+}
+
+/* Басты экран */
+.hero {
+    background: linear-gradient(135deg, #b9d9e6, #507f9b);
+    padding: 30px 8%;
+    min-height: 350px;
+}
+
+.hero-content {
+    margin-top: 20px;
+    max-width: 600px;
+}
+
+.hero-content p {
+    margin-bottom: 15px;
+}
+
+.hero-content h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #087da7;
+}
+
+.btn {
+    display: block;
+    width: 220px;
+    text-align: center;
+    padding: 12px;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #173b54;
+    border: 1px solid #173b54;
+    border-radius: 8px;
+}
+
+.blue {
+    background-color: #087da7;
+    color: white;
+    border: none;
+}
+
+/* Мамандықтар */
+.specialties {
+    padding: 40px 8%;
+}
+
+.specialties h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    flex: 1;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+    padding-bottom: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.card h3,
+.card p,
+.card a {
+    margin: 10px;
+}
+
+.card p {
+    color: #718999;
+}
+
+.card a {
+    color: #087da7;
+    text-decoration: none;
+}
+
+/* Навигация */
+.navigation {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 16px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.logo {
+    color: #087da7;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navigation nav {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.navigation nav a {
+    color: #173b54;
+    text-decoration: none;
+}
+
+.navigation nav a:hover {
+    color: #087da7;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.nav-actions input {
+    width: 180px;
+    padding: 10px 14px;
+    border: 1px solid #c9dbe5;
+    border-radius: 20px;
+}
+
+.login {
+    background-color: #087da7;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Мәзірден өткенде тақырып жабылып қалмауы үшін */
+.specialties,
+.news {
+    scroll-margin-top: 90px;
+}
+
+/* Жаңалықтар */
+.news {
+    padding: 40px 8%;
+}
+
+.news h2 {
+    margin-bottom: 25px;
+}
+
+.news-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.news-card {
+    background-color: white;
+    flex: 1;
+    border-radius: 15px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.news-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.news-card h3,
+.news-card p,
+.news-card a {
+    margin: 10px;
+}
+
+.news-card p {
+    color: #718999;
+}
+
+.news-card a {
+    text-decoration: none;
+    color: #087da7;
+}
+
+/* Төменгі бөлім */
+footer {
+    background-color: #d5e9f1;
+    padding: 30px 8%;
+}
+
+.footer-content h2 {
+    color: #087da7;
+}
+
+.contact {
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.copyright {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+/* Телефонға арналған */
+@media (max-width: 768px) {
+
+    .cards,
+    .news-cards {
+        flex-direction: column;
+    }
+
+    .navigation {
+        flex-direction: column;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+/* Телефонда мәзір экранның көп бөлігін алмауы үшін */
+@media (max-width: 700px) {
+    .navigation {
+        position: static;
+        justify-content: center;
+    }
+
+    .specialties,
+    .news {
+        scroll-margin-top: 0;
+    }
+}
+
+/* JavaScript элементтері */
+[hidden] {
+    display: none !important;
+}
+
+.navigation nav a.active {
+    color: #087da7;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 26px;
+    color: #087da7;
+    cursor: pointer;
+}
+
+.no-results {
+    text-align: center;
+    padding: 20px;
+}
+
+.to-top {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 44px;
+    height: 44px;
+    border: none;
+    border-radius: 50%;
+    background-color: #087da7;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+@media (max-width: 700px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .navigation nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navigation nav.open {
+        display: flex;
+    }
+}
